@@ -2,7 +2,7 @@
 
 Minecraft 白名单邀请码自助领取与私聊运维管理插件。绑定单一核心群聊，群成员在群内申请时核查资格并私聊下发邀请码，管理员与超级用户通过私聊进行初始化与发码管理。
 
-如果需要部署包含全部插件的完整机器人，请阅读[整套机器人的安装说明](https://github.com/FlyingPig278/XDUCraft-bot)。
+如果需要部署包含全部插件的完整机器人，请阅读[整套机器人的安装说明](https://github.com/XDUCraft-Bot/XDUCraft-bot)。
 
 ## 功能与行为
 
@@ -15,8 +15,8 @@ Minecraft 白名单邀请码自助领取与私聊运维管理插件。绑定单�
 在现有 NoneBot 2.4.x 项目环境中，先安装 Core 核心包，再安装本插件：
 
 ```bash
-pip install "nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-core.git@v0.3.0"
-pip install "nonebot-plugin-xducraft-invite @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-invite.git@v0.1.0"
+pip install "nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core.git@v0.3.0"
+pip install "nonebot-plugin-xducraft-invite @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-invite.git@v0.1.0"
 ```
 
 在已有项目的 `pyproject.toml` 中的 `plugins` 列表中追加模块，不要覆盖已有配置：
@@ -46,7 +46,7 @@ plugins = [
 
 首先确认已配置 `invite_group_id` 与 `invite_api_secret`，且 `invite_api_url` 为合法 HTTPS 地址，并重启 NoneBot 进程加载这些参数。
 
-接着开启插件全局总开关。全局开关是所有邀请码指令（包括群内申请和私聊管理）生效的前提。请在 WebUI 管理面板的插件页面开启邀请码插件，或者参考[不使用网页时启用插件](https://github.com/FlyingPig278/nonebot-plugin-xducraft-core#不使用网页时启用插件)在代码中单次启用。
+接着开启插件全局总开关。全局开关是所有邀请码指令（包括群内申请和私聊管理）生效的前提。请在 WebUI 管理面板的插件页面开启邀请码插件，或者参考[不使用网页时启用插件](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core#不使用网页时启用插件)在代码中单次启用。
 
 然后由超级用户私聊机器人发送 `/invite init` 完成初始化。机器人会拉取绑定群当前所有成员建立历史记录，并自动开启该群的自助领取功能。在未完成初始化前，自助领取功能无法开启。
 
@@ -79,7 +79,7 @@ plugins = [
 ## 本地开发与测试
 
 ```bash
-pip install "nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-core.git@v0.3.0"
+pip install "nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core.git@v0.3.0"
 pip install -e ".[dev]"
 pytest
 python -m build
